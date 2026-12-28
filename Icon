@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<body>
+  <button onclick="make(192)">Download icon-192.png</button>
+  <button onclick="make(512)">Download icon-512.png</button>
+  <script>
+    function make(size) {
+      const c = document.createElement('canvas');
+      c.width = c.height = size;
+      const ctx = c.getContext('2d');
+      const g = ctx.createLinearGradient(0, 0, size, size);
+      g.addColorStop(0, '#1C4E6F');
+      g.addColorStop(1, '#2F6B8F');
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      ctx.roundRect(0, 0, size, size, size * 0.22);
+      ctx.fill();
+
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = `700 ${Math.round(size * 0.44)}px system-ui, sans-serif`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('✓', size / 2, size * 0.53);
+
+      const a = document.createElement('a');
+      a.download = `icon-${size}.png`;
+      a.href = c.toDataURL('image/png');
+      a.click();
+    }
+  </script>
+</body>
+</html>
