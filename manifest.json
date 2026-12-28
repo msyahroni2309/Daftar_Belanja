@@ -1,0 +1,25 @@
+{
+  "name": "Daftar & Laporan Belanja",
+  "short_name": "Belanja",
+  "description": "Catatan daftar belanja dengan input harga saat centang dan laporan bulanan.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEF4F8",
+  "theme_color": "#1C4E6F",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
